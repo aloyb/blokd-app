@@ -14,6 +14,8 @@ function loadData() {
 // Nominal yang dipakai untuk satu bulan tertentu.
 // Sebagian rumah nominalnya berubah di tengah tahun (mis. Blok E: 50rb lalu
 // turun jadi 30rb), jadi `paidAmounts` per bulan menang atas `amount`.
+// Nominal Rp 20.000 adalah tarif sah (peraturan komplek baru) — juga tertangani
+// lewat `paidAmounts`.
 // ATURAN DES (mulai Desember 2026): tidak ada lagi 40rb/30rb — rumah kosong 20rb,
 // dihuni 50rb.
 function amountForMonth(member, month) {

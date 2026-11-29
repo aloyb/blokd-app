@@ -36,8 +36,8 @@ export default function handler(req, res) {
     ink: '#1F2937', muted: '#6B7280', line: '#D8E0EA', soft: '#EAF7F0',
     softAlt: '#F6FDF9', brand: '#128F55', brandDark: '#0B6B3F',
     paid: '#15803D', unpaid: '#B42318', warning: '#B45309', white: '#FFFFFF',
-    // Warna centang sesuai nominal iuran: hijau 50rb, biru 40rb, kuning 30rb.
-    paid30: '#D97706', paid40: '#2563EB', paid50: '#15803D',
+    // Warna centang sesuai nominal iuran: 50rb hijau, 40rb biru, 30rb & 20rb kuning.
+    paid20: '#D97706', paid30: '#D97706', paid40: '#2563EB', paid50: '#15803D',
   };
 
   function rupiah(value) {
@@ -57,7 +57,7 @@ export default function handler(req, res) {
     return Number(member.amount) || 50000;
   }
   function colorForAmount(amt) {
-    if (amt && amt <= 30000) return colors.paid30;
+    if (amt && amt <= 30000) return colors.paid30; // 20rb & 30rb pakai kuning
     if (amt && amt <= 40000) return colors.paid40;
     return colors.paid50;
   }
@@ -228,6 +228,7 @@ export default function handler(req, res) {
     };
     let lx = page.margin;
     const legendItems = [
+      { color: colors.paid20, label: 'iuran 20rb' },
       { color: colors.paid30, label: 'iuran 30rb' },
       { color: colors.paid40, label: 'iuran 40rb' },
       { color: colors.paid50, label: 'iuran 50rb' },

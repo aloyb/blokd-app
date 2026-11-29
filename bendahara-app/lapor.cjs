@@ -52,13 +52,20 @@ const LOCK_MAX_AGE_MS = 10 * 60 * 1000;   // lock lebih tua dari 10 menit diangg
 const FP_WINDOW_MS = 24 * 60 * 60 * 1000; // tolak isi laporan identik dalam 24 jam
 
 // ---- ATURAN DES (mulai Desember 2026) -------------------------------------
-// Tidak ada lagi iuran 40rb / 30rb. Rumah kosong (vacant) = 20rb, dihuni = 50rb.
+// Peraturan komplek baru: tidak ada lagi iuran 40rb / 30rb.
+// Rumah kosong (vacant) = 20rb, dihuni = 50rb.
 const DES_RULE_MONTH = 'dec';
 const DES_VACANT = 20000;
 const DES_OCCUPIED = 50000;
 function desAmountFor(member) {
   return member && member.vacant ? DES_VACANT : DES_OCCUPIED;
 }
+
+// ---- ATURAN 20RB (peraturan komplek baru, berlaku SETIAP bulan) ------------
+// Nominal Rp 20.000 adalah tarif sah (rumah kosong / keringanan). Kalau user
+// menyebut nominal secara eksplisit (mis. "F7 1 20k"), nominal itu dipakai
+// untuk bulan yang ditandai. Tanpa nominal, tarif normal tetap berlaku
+// (Desember: kosong 20rb / dihuni 50rb; bulan lain: amount / 50rb).
 
 let lockHeld = false;
 function acquireLock(p) {
@@ -289,6 +296,8 @@ function main() {
       fail('Rumah ' + p.house + ' (' + member.name + ') sudah lunas s.d. akhir tahun / tidak ada bulan tersisa untuk ditandai.');
     }
     // Nominal PER BULAN (Desember bisa beda: kosong 20rb / dihuni 50rb).
+    // Nominal eksplisit dari user (mis. "20k") menang untuk bulan itu.
+    // Nominal 20rb didukung penuh (peraturan komplek baru) — tidak dianggap salah.
     const perMonth = {};
     let total = 0;
     for (const mk of months) {
@@ -360,9 +369,10 @@ function main() {
       const eff = p.perMonth[mk];
       const base = amountFor(target, mk);
       target.payments[mk] = true;
-      // Nominal yang disebut user (mis. "30k") ATAU tarif Desember (kosong 20rb / dihuni 50rb)
-      // = nominal BULAN ITU, bukan sekadar teks. Disimpan ke paidAmounts supaya kas & PDF ikut
-      // benar. Field `amount` TIDAK diubah.
+      // Nominal yang disebut user (mis. "30k" / "20k") ATAU tarif Desember
+      // (kosong 20rb / dihuni 50rb) = nominal BULAN ITU, bukan sekadar teks.
+      // Disimpan ke paidAmounts supaya kas & PDF ikut benar.
+      // Field `amount` TIDAK diubah (tarif default rumah tetap).
       if (eff != null && eff > 0 && eff !== base) {
         target.paidAmounts = target.paidAmounts || {};
         target.paidAmounts[mk] = eff;
