@@ -3469,8 +3469,12 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
@@ -5887,6 +5891,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E1 RIFANI bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-11-29",
+      "ts": 1795950636338
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E1 RIFANI bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-11-29",
+      "ts": 1795950636338
+    },
     {
       "icon": "💰",
       "text": "Blok F F9 Lia bayar iuran Oktober 2026 (Rp 50.000)",
