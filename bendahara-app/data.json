@@ -4344,8 +4344,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           },
           "vacant": false
         },
@@ -5891,6 +5891,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E41 RENALDI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-11-29",
+      "ts": 1795959904980
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E41 RENALDI bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-11-29",
+      "ts": 1795959904980
+    },
     {
       "icon": "💰",
       "text": "Blok E E1 RIFANI bayar iuran Desember 2026 (Rp 20.000)",
