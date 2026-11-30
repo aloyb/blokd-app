@@ -9370,6 +9370,26 @@
       "date": "2026-11-26",
       "amount": 1300000,
       "keterangan": "sampah"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 350000,
+      "keterangan": "uang lelah ketua"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 200000,
+      "keterangan": "uang lelah bendahara"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 250000,
+      "keterangan": "keperluan wakar"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 239000,
+      "keterangan": "keperluan pos"
     }
   ],
   "pemasukanKas": {
