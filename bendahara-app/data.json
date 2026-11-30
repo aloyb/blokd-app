@@ -3669,7 +3669,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5891,6 +5891,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E10 RAHIM bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-11-30",
+      "ts": 1796041706690
+    },
     {
       "icon": "💰",
       "text": "Blok C C31 Ahid bayar iuran Desember 2026 (Rp 50.000)",
