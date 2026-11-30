@@ -1965,8 +1965,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5891,6 +5891,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C31 Ahid bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-11-30",
+      "ts": 1796014465461
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C31 Ahid bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-11-30",
+      "ts": 1796014465461
+    },
     {
       "icon": "💰",
       "text": "Blok E E41 RENALDI bayar iuran Desember 2026 (Rp 50.000)",
