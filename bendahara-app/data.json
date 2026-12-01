@@ -2212,7 +2212,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5891,6 +5891,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C43 Wawan bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796136725227
+    },
     {
       "icon": "💰",
       "text": "Blok D D12 Ayu bayar iuran November 2026 (Rp 50.000)",
