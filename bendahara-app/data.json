@@ -3880,8 +3880,8 @@
             "aug": false,
             "sep": false,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5891,6 +5891,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E19 Jasmine bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796122077048
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E19 Jasmine bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796122077048
+    },
     {
       "icon": "💰",
       "text": "Blok E E29 ZULKIPLI bayar iuran Desember 2026 (Rp 50.000)",
