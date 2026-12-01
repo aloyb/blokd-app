@@ -3067,8 +3067,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5891,6 +5891,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D29 Apri bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796143804753
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D29 Apri bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796143804753
+    },
     {
       "icon": "💰",
       "text": "Blok F F28 Hikmah bayar iuran Desember 2026 (Rp 50.000)",
