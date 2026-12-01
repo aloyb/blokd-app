@@ -4771,7 +4771,10 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 20000
           }
         },
         {
@@ -5891,6 +5894,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F20 Akbar bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-01",
+      "ts": 1796160433228
+    },
     {
       "icon": "💰",
       "text": "Blok D D29 Apri bayar iuran Desember 2026 (Rp 50.000)",
