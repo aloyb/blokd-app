@@ -5034,7 +5034,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "paidAmounts": {
             "feb": 30000,
@@ -5891,6 +5891,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok G G2 Fikri bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796130482813
+    },
     {
       "icon": "💰",
       "text": "Blok D D18 Rizal bayar iuran Desember 2026 (Rp 50.000)",
