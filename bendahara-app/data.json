@@ -1011,7 +1011,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -1031,7 +1031,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -1214,7 +1214,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -2919,7 +2919,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -3273,8 +3273,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -3629,7 +3629,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4157,7 +4157,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "vacant": false
         },
@@ -5891,6 +5891,54 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B17 YULI FAHMI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok B B26 BUDHI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok B B16 AMI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E8 RIZA bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E32 RIADI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D22 Lina bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D39 Aulia bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D39 Aulia bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796120500927
+    },
     {
       "icon": "💰",
       "text": "Blok E E10 RAHIM bayar iuran Desember 2026 (Rp 50.000)",
