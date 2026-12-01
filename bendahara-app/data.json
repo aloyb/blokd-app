@@ -4944,7 +4944,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5891,6 +5891,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F28 Hikmah bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796138333984
+    },
     {
       "icon": "💰",
       "text": "Blok C C43 Wawan bayar iuran Desember 2026 (Rp 50.000)",
