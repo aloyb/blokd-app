@@ -2711,7 +2711,7 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
+            "nov": true,
             "dec": false
           }
         },
@@ -5891,6 +5891,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D12 Ayu bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796131548125
+    },
     {
       "icon": "💰",
       "text": "Blok G G2 Fikri bayar iuran Desember 2026 (Rp 50.000)",
