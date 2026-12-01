@@ -4096,7 +4096,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4282,7 +4282,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "vacant": false
         },
@@ -5891,6 +5891,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E29 ZULKIPLI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796121350802
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E38 SYARIF/UNA bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-01",
+      "ts": 1796121350802
+    },
     {
       "icon": "💰",
       "text": "Blok B B17 YULI FAHMI bayar iuran Desember 2026 (Rp 50.000)",
