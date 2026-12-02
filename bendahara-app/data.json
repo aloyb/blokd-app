@@ -4583,8 +4583,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5894,6 +5894,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F9 Lia bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-02",
+      "ts": 1796215075682
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F9 Lia bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-02",
+      "ts": 1796215075682
+    },
     {
       "icon": "💰",
       "text": "Blok B B20 Aria bayar iuran November 2026 (Rp 50.000)",
