@@ -971,7 +971,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -1091,7 +1091,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5894,6 +5894,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B14 NURUL bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-02",
+      "ts": 1796214138422
+    },
+    {
+      "icon": "💰",
+      "text": "Blok B B20 Aria bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-02",
+      "ts": 1796214138422
+    },
     {
       "icon": "💰",
       "text": "Blok A A26 Syarif Hidayat bayar iuran Desember 2026 (Rp 50.000)",
