@@ -1090,7 +1090,7 @@
             "aug": false,
             "sep": false,
             "oct": false,
-            "nov": false,
+            "nov": true,
             "dec": true
           }
         },
@@ -5894,6 +5894,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B20 Aria bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-02",
+      "ts": 1796214206328
+    },
     {
       "icon": "💰",
       "text": "Blok B B14 NURUL bayar iuran Desember 2026 (Rp 50.000)",
