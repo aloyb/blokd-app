@@ -3950,7 +3950,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5894,6 +5894,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E22 IMA bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-02",
+      "ts": 1796194062176
+    },
     {
       "icon": "💰",
       "text": "Blok F F19 Iqbal bayar iuran Desember 2026 (Rp 50.000)",
