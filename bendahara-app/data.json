@@ -2194,7 +2194,7 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
+            "nov": true,
             "dec": false
           }
         },
@@ -5897,6 +5897,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C42 Nova bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796278585365
+    },
     {
       "icon": "💰",
       "text": "Blok A A33 Liza bayar iuran Desember 2026 (Rp 50.000)",
