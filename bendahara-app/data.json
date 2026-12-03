@@ -121,8 +121,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -1111,7 +1111,10 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 20000
           }
         },
         {
@@ -1234,7 +1237,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -2292,7 +2295,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -3148,7 +3151,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4731,7 +4734,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5894,6 +5897,48 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B27 HUSIN bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
+    {
+      "icon": "💰",
+      "text": "Blok B B21 LATIFAH bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D33 Hanafi bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C47 Ali bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F18 Zeda bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A6 Siti Fiteriani bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A6 Siti Fiteriani bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-03",
+      "ts": 1796273533981
+    },
     {
       "icon": "💰",
       "text": "Blok D D10 Ajay bayar iuran November 2026 (Rp 50.000)",
