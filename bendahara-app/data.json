@@ -822,7 +822,10 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 20000
           }
         },
         {
@@ -5897,6 +5900,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B7 HERNI bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-03",
+      "ts": 1796290702081
+    },
     {
       "icon": "💰",
       "text": "Blok C C42 Nova bayar iuran November 2026 (Rp 50.000)",
