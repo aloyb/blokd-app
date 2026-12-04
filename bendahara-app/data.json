@@ -954,7 +954,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5900,6 +5900,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B13 YULI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-04",
+      "ts": 1796394819986
+    },
     {
       "icon": "💰",
       "text": "Blok F F1 Santoso bayar iuran Desember 2026 (Rp 50.000)",
