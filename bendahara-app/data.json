@@ -4268,7 +4268,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4309,7 +4309,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "vacant": false
         },
@@ -4880,7 +4880,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5900,6 +5900,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E39 NI'MAH bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-04",
+      "ts": 1796372262819
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E37 YUDHA bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-04",
+      "ts": 1796372262819
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F25 Zahid bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-04",
+      "ts": 1796372262819
+    },
     {
       "icon": "💰",
       "text": "Blok D D1 Adit bayar iuran Desember 2026 (Rp 50.000)",
