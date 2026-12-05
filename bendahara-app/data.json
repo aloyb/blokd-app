@@ -5421,7 +5421,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "paidAmounts": {
             "mar": 30000,
@@ -5672,7 +5672,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5900,6 +5900,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok G G32 Rifki bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-05",
+      "ts": 1796440552643
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G20 Nurul bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-05",
+      "ts": 1796440552643
+    },
     {
       "icon": "💰",
       "text": "Blok B B13 YULI bayar iuran Desember 2026 (Rp 50.000)",
