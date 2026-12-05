@@ -4840,7 +4840,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5900,6 +5900,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F23 Abdi bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-05",
+      "ts": 1796501866208
+    },
     {
       "icon": "💰",
       "text": "Blok G G32 Rifki bayar iuran Desember 2026 (Rp 50.000)",
