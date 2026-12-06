@@ -3050,9 +3050,9 @@
             "may": true,
             "jun": true,
             "jul": true,
-            "aug": false,
-            "sep": false,
-            "oct": false,
+            "aug": true,
+            "sep": true,
+            "oct": true,
             "nov": false,
             "dec": false
           }
@@ -5900,6 +5900,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D28 Syarif bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-06",
+      "ts": 1796584107731
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D28 Syarif bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-06",
+      "ts": 1796584107731
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D28 Syarif bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-06",
+      "ts": 1796584107731
+    },
     {
       "icon": "💰",
       "text": "Blok F F27 Ervansyah bayar iuran Desember 2026 (Rp 50.000)",
