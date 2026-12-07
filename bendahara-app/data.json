@@ -1074,7 +1074,10 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 20000
           }
         },
         {
@@ -2636,9 +2639,9 @@
             "jul": true,
             "aug": true,
             "sep": true,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -4143,7 +4146,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5900,6 +5903,36 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D8 Fathur bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-07",
+      "ts": 1796629669214
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D8 Fathur bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-07",
+      "ts": 1796629669214
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D8 Fathur bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-07",
+      "ts": 1796629669214
+    },
+    {
+      "icon": "💰",
+      "text": "Blok B B19 YENI bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-07",
+      "ts": 1796629669214
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E31 MADNOR bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-07",
+      "ts": 1796629669214
+    },
     {
       "icon": "💰",
       "text": "Blok E E5 FADIL bayar iuran Desember 2026 (Rp 50.000)",
