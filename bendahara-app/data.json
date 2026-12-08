@@ -3523,7 +3523,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5903,6 +5903,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E3 RIZA bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-08",
+      "ts": 1796770304268
+    },
     {
       "icon": "💰",
       "text": "Blok E E4 AHMAD bayar iuran Desember 2026 (Rp 50.000)",
