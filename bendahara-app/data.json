@@ -3503,7 +3503,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5244,7 +5244,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5903,6 +5903,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok G G11 - bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-08",
+      "ts": 1796717832663
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E2 ILMI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-08",
+      "ts": 1796717832663
+    },
     {
       "icon": "💰",
       "text": "Blok D D36 Latif bayar iuran Desember 2026 (Rp 50.000)",
