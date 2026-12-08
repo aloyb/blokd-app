@@ -3543,7 +3543,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5903,6 +5903,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E4 AHMAD bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-08",
+      "ts": 1796727058067
+    },
     {
       "icon": "💰",
       "text": "Blok G G11 - bayar iuran Desember 2026 (Rp 50.000)",
