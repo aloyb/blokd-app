@@ -1412,7 +1412,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -2141,7 +2141,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -2341,7 +2341,10 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 20000
           }
         },
         {
@@ -5903,6 +5906,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C5 Rahman bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-10",
+      "ts": 1796890439106
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C49 Sayyidah bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-10",
+      "ts": 1796890439106
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C39 Afdhal bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-10",
+      "ts": 1796890439106
+    },
     {
       "icon": "💰",
       "text": "Blok B B28 RAHMAN bayar iuran Desember 2026 (Rp 50.000)",
