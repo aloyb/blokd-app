@@ -2455,7 +2455,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5906,6 +5906,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C54 Sary bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-10",
+      "ts": 1796905302294
+    },
     {
       "icon": "💰",
       "text": "Blok C C5 Rahman bayar iuran Desember 2026 (Rp 50.000)",
