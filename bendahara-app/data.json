@@ -2516,14 +2516,14 @@
             "feb": true,
             "mar": true,
             "apr": true,
-            "may": false,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5906,6 +5906,54 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran Juli 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran Juni 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D2 Jumbri bayar iuran Mei 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797075371507
+    },
     {
       "icon": "💰",
       "text": "Blok C C29 Rafa bayar iuran Oktober 2026 (Rp 50.000)",
