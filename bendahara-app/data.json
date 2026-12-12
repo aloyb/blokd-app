@@ -1928,9 +1928,9 @@
             "may": true,
             "jun": true,
             "jul": true,
-            "aug": false,
-            "sep": false,
-            "oct": false,
+            "aug": true,
+            "sep": true,
+            "oct": true,
             "nov": false,
             "dec": false
           }
@@ -5906,6 +5906,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C29 Rafa bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797047192617
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C29 Rafa bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797047192617
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C29 Rafa bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-12",
+      "ts": 1797047192617
+    },
     {
       "icon": "💰",
       "text": "Blok C C54 Sary bayar iuran Desember 2026 (Rp 50.000)",
