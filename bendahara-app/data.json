@@ -402,12 +402,12 @@
             "apr": true,
             "may": true,
             "jun": true,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5932,6 +5932,42 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A20 Budi Irawan bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-14",
+      "ts": 1797252241335
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A20 Budi Irawan bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-14",
+      "ts": 1797252241335
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A20 Budi Irawan bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-14",
+      "ts": 1797252241335
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A20 Budi Irawan bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-14",
+      "ts": 1797252241335
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A20 Budi Irawan bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-14",
+      "ts": 1797252241335
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A20 Budi Irawan bayar iuran Juli 2026 (Rp 50.000)",
+      "date": "2026-12-14",
+      "ts": 1797252241335
+    },
     {
       "icon": "💰",
       "text": "Blok F F10 Lina bayar iuran Desember 2026 (Rp 20.000)",
