@@ -4604,8 +4604,34 @@
           "name": "Lina",
           "amount": 50000,
           "isException": false,
-          "payments": {},
-          "vacant": true
+          "payments": {
+            "jan": true,
+            "feb": true,
+            "mar": true,
+            "apr": true,
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "vacant": true,
+          "paidAmounts": {
+            "jan": 20000,
+            "feb": 20000,
+            "mar": 20000,
+            "apr": 20000,
+            "may": 20000,
+            "jun": 20000,
+            "jul": 20000,
+            "aug": 20000,
+            "sep": 20000,
+            "oct": 20000,
+            "nov": 20000
+          }
         },
         {
           "houseNumber": "F11",
@@ -5906,6 +5932,78 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Oktober 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran September 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Agustus 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Juli 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Juni 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Mei 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran April 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Maret 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Februari 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F10 Lina bayar iuran Januari 2026 (Rp 20.000)",
+      "date": "2026-12-14",
+      "ts": 1797250587927
+    },
     {
       "icon": "💰",
       "text": "Blok D D2 Jumbri bayar iuran Desember 2026 (Rp 50.000)",
