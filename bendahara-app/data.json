@@ -4618,7 +4618,6 @@
             "nov": true,
             "dec": true
           },
-          "vacant": true,
           "paidAmounts": {
             "jan": 20000,
             "feb": 20000,
@@ -4630,7 +4629,8 @@
             "aug": 20000,
             "sep": 20000,
             "oct": 20000,
-            "nov": 20000
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
