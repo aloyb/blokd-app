@@ -608,7 +608,10 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 40000
           }
         },
         {
@@ -5932,6 +5935,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A30 Ari Darlan bayar iuran Desember 2026 (Rp 40.000)",
+      "date": "2026-12-15",
+      "ts": 1797330192052
+    },
     {
       "icon": "💰",
       "text": "Blok D D45 Mahrita bayar iuran Desember 2026 (Rp 50.000)",
