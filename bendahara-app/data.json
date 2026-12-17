@@ -1099,8 +1099,8 @@
             "aug": false,
             "sep": false,
             "oct": false,
-            "nov": true,
-            "dec": true
+            "nov": false,
+            "dec": false
           }
         },
         {
@@ -1205,8 +1205,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6447,19 +6447,7 @@
     },
     {
       "icon": "💰",
-      "text": "Blok B B20 Aria bayar iuran November 2026 (Rp 50.000)",
-      "date": "2026-12-02",
-      "ts": 1796214206328
-    },
-    {
-      "icon": "💰",
       "text": "Blok B B14 NURUL bayar iuran Desember 2026 (Rp 50.000)",
-      "date": "2026-12-02",
-      "ts": 1796214138422
-    },
-    {
-      "icon": "💰",
-      "text": "Blok B B20 Aria bayar iuran Desember 2026 (Rp 50.000)",
       "date": "2026-12-02",
       "ts": 1796214138422
     },
