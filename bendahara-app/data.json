@@ -2623,11 +2623,14 @@
             "may": true,
             "jun": true,
             "jul": true,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 40000
           }
         },
         {
@@ -3866,10 +3869,10 @@
           "isException": false,
           "payments": {
             "jan": true,
-            "feb": false,
-            "mar": false,
-            "apr": false,
-            "may": false,
+            "feb": true,
+            "mar": true,
+            "apr": true,
+            "may": true,
             "jun": false,
             "jul": false,
             "aug": false,
@@ -5935,6 +5938,60 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D7 Toni bayar iuran Desember 2026 (Rp 40.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D7 Toni bayar iuran November 2026 (Rp 40.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D7 Toni bayar iuran Oktober 2026 (Rp 40.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D7 Toni bayar iuran September 2026 (Rp 40.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D7 Toni bayar iuran Agustus 2026 (Rp 40.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E18 MEMEL bayar iuran Mei 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E18 MEMEL bayar iuran April 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E18 MEMEL bayar iuran Maret 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E18 MEMEL bayar iuran Februari 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797521732152
+    },
     {
       "icon": "💰",
       "text": "Blok B B29 IMAN bayar iuran Desember 2026 (Rp 50.000)",
