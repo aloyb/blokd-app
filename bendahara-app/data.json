@@ -5502,8 +5502,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           },
           "paidAmounts": {
             "feb": 30000,
@@ -5938,6 +5938,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok G G22 Abdurahman bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797526006348
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G22 Abdurahman bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797526006348
+    },
     {
       "icon": "💰",
       "text": "Blok D D7 Toni bayar iuran Desember 2026 (Rp 40.000)",
