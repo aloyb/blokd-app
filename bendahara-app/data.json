@@ -40,9 +40,9 @@
             "jul": true,
             "aug": true,
             "sep": true,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -1286,7 +1286,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5935,6 +5935,30 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B29 IMAN bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797514596881
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A2 Hidayatullah bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797514596881
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A2 Hidayatullah bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797514596881
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A2 Hidayatullah bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-17",
+      "ts": 1797514596881
+    },
     {
       "icon": "💰",
       "text": "Blok C C44 Ade bayar iuran Desember 2026 (Rp 50.000)",
