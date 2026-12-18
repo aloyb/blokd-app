@@ -2664,13 +2664,22 @@
             "mar": true,
             "apr": true,
             "may": true,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "jun": 20000,
+            "jul": 20000,
+            "aug": 20000,
+            "sep": 20000,
+            "oct": 20000,
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
@@ -5938,6 +5947,48 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran Oktober 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran September 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran Agustus 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran Juli 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D9 Supiyan bayar iuran Juni 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797574203637
+    },
     {
       "icon": "💰",
       "text": "Blok E E28 YUSNI bayar iuran Desember 2026 (Rp 50.000)",
