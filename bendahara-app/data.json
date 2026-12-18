@@ -3777,7 +3777,7 @@
         },
         {
           "houseNumber": "E14",
-          "name": "USUP",
+          "name": "Eca",
           "amount": 50000,
           "isException": false,
           "payments": {
@@ -3792,9 +3792,12 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           },
-          "vacant": true
+          "vacant": false,
+          "paidAmounts": {
+            "dec": 20000
+          }
         },
         {
           "houseNumber": "E15",
@@ -5947,6 +5950,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E14 Eca bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-18",
+      "ts": 1797576380778
+    },
     {
       "icon": "💰",
       "text": "Blok D D9 Supiyan bayar iuran Desember 2026 (Rp 20.000)",
