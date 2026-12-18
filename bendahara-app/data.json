@@ -4093,8 +4093,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -4552,7 +4552,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5938,6 +5938,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E28 YUSNI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-18",
+      "ts": 1797571858525
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E28 YUSNI bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-18",
+      "ts": 1797571858525
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F7 Helmy bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-18",
+      "ts": 1797571858525
+    },
     {
       "icon": "💰",
       "text": "Blok G G22 Abdurahman bayar iuran Desember 2026 (Rp 50.000)",
