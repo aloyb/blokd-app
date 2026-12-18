@@ -2586,8 +2586,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5961,6 +5961,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D5 Rif'at bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-18",
+      "ts": 1797603676099
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D5 Rif'at bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-18",
+      "ts": 1797603676099
+    },
     {
       "icon": "💰",
       "text": "Blok C C32 Dafit bayar iuran Desember 2026 (Rp 50.000)",
