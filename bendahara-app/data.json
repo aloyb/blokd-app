@@ -1106,7 +1106,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5980,6 +5980,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok B B20 Aria bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-21",
+      "ts": 1797860941482
+    },
     {
       "icon": "💰",
       "text": "Blok C C53 Mardiyanto bayar iuran Desember 2026 (Rp 50.000)",
