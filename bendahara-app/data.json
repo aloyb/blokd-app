@@ -2457,7 +2457,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5172,7 +5172,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "paidAmounts": {
             "jan": 30000
@@ -5980,6 +5980,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C53 Mardiyanto bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-21",
+      "ts": 1797853701035
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G4 Hartati bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-21",
+      "ts": 1797853701035
+    },
     {
       "icon": "💰",
       "text": "Blok C C9 Andrian bayar iuran Desember 2026 (Rp 50.000)",
