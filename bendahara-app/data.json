@@ -3734,8 +3734,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           },
           "paidAmounts": {
             "jan": 50000,
@@ -5980,6 +5980,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E11 ELSA bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-22",
+      "ts": 1797943263577
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E11 ELSA bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-22",
+      "ts": 1797943263577
+    },
     {
       "icon": "💰",
       "text": "Blok B B20 Aria bayar iuran Desember 2026 (Rp 50.000)",
