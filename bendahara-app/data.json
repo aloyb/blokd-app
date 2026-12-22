@@ -3006,9 +3006,9 @@
             "jul": true,
             "aug": true,
             "sep": true,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5980,6 +5980,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D24 Nazar bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-22",
+      "ts": 1797947764388
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D24 Nazar bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-22",
+      "ts": 1797947764388
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D24 Nazar bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-22",
+      "ts": 1797947764388
+    },
     {
       "icon": "💰",
       "text": "Blok E E11 ELSA bayar iuran Desember 2026 (Rp 50.000)",
