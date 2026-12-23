@@ -3619,8 +3619,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           },
           "paidAmounts": {
             "jan": 50000,
@@ -3632,7 +3632,9 @@
             "jul": 30000,
             "aug": 30000,
             "sep": 30000,
-            "oct": 30000
+            "oct": 30000,
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
@@ -3845,8 +3847,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -3865,8 +3867,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           },
           "paidAmounts": {
             "jan": 50000,
@@ -3878,7 +3880,9 @@
             "oct": 30000,
             "jul": 30000,
             "aug": 30000,
-            "sep": 30000
+            "sep": 30000,
+            "nov": 30000,
+            "dec": 30000
           }
         },
         {
@@ -5980,6 +5984,42 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E16 - bayar iuran Desember 2026 (Rp 30.000)",
+      "date": "2026-12-23",
+      "ts": 1798033492387
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E16 - bayar iuran November 2026 (Rp 30.000)",
+      "date": "2026-12-23",
+      "ts": 1798033492387
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E15 HUSNI bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798033492387
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E15 HUSNI bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798033492387
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E6 SYARIF bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-23",
+      "ts": 1798033492387
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E6 SYARIF bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-12-23",
+      "ts": 1798033492387
+    },
     {
       "icon": "💰",
       "text": "Blok F F30 Hengky bayar iuran Desember 2026 (Rp 50.000)",
