@@ -451,10 +451,10 @@
             "jun": true,
             "jul": true,
             "aug": true,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5980,6 +5980,30 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A22 Rahman Nazir bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798024344098
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A22 Rahman Nazir bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798024344098
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A22 Rahman Nazir bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798024344098
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A22 Rahman Nazir bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798024344098
+    },
     {
       "icon": "💰",
       "text": "Blok E E33 DIANA bayar iuran Desember 2026 (Rp 50.000)",
