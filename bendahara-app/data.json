@@ -1914,7 +1914,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5980,6 +5980,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C27 Dhani bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798028287107
+    },
     {
       "icon": "💰",
       "text": "Blok C C29 Rafa bayar iuran Desember 2026 (Rp 50.000)",
