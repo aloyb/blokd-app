@@ -2758,7 +2758,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -3981,7 +3981,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "paidAmounts": {
             "feb": 30000,
@@ -5980,6 +5980,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D12 Ayu bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798028672189
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E21 QIMAL bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798028672189
+    },
     {
       "icon": "💰",
       "text": "Blok C C27 Dhani bayar iuran Desember 2026 (Rp 50.000)",
