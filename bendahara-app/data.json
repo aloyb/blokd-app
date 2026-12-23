@@ -267,8 +267,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           },
           "paidAmounts": {
             "jan": 30000,
@@ -5984,6 +5984,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A13 Samani bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798034728490
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A13 Samani bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-23",
+      "ts": 1798034728490
+    },
     {
       "icon": "💰",
       "text": "Blok E E16 - bayar iuran Desember 2026 (Rp 30.000)",
