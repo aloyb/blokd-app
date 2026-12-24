@@ -5184,7 +5184,7 @@
         },
         {
           "houseNumber": "G5",
-          "name": "-",
+          "name": "Rini",
           "amount": 50000,
           "isException": false,
           "payments": {
@@ -5195,11 +5195,18 @@
             "may": false,
             "jun": false,
             "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "aug": 20000,
+            "sep": 20000,
+            "oct": 20000,
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
@@ -5984,6 +5991,36 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok G G5 Rini bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-24",
+      "ts": 1798081511238
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G5 Rini bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-12-24",
+      "ts": 1798081511238
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G5 Rini bayar iuran Oktober 2026 (Rp 20.000)",
+      "date": "2026-12-24",
+      "ts": 1798081511238
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G5 Rini bayar iuran September 2026 (Rp 20.000)",
+      "date": "2026-12-24",
+      "ts": 1798081511238
+    },
+    {
+      "icon": "💰",
+      "text": "Blok G G5 Rini bayar iuran Agustus 2026 (Rp 20.000)",
+      "date": "2026-12-24",
+      "ts": 1798081511238
+    },
     {
       "icon": "💰",
       "text": "Blok F F13 Fadil bayar iuran Desember 2026 (Rp 50.000)",
