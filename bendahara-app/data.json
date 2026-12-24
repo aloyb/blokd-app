@@ -4578,7 +4578,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4733,7 +4733,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5984,6 +5984,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F13 Fadil bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-24",
+      "ts": 1798076700898
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F6 Dodi bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-24",
+      "ts": 1798076700898
+    },
     {
       "icon": "💰",
       "text": "Blok A A13 Samani bayar iuran Desember 2026 (Rp 50.000)",
