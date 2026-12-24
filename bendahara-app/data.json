@@ -2922,7 +2922,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4034,7 +4034,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5991,6 +5991,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D20 Rizky bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-24",
+      "ts": 1798086026260
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E23 Dayat bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-24",
+      "ts": 1798086026260
+    },
     {
       "icon": "💰",
       "text": "Blok G G5 Rini bayar iuran Desember 2026 (Rp 20.000)",
