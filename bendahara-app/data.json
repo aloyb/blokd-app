@@ -1433,15 +1433,18 @@
             "jan": true,
             "feb": true,
             "mar": true,
-            "apr": false,
-            "may": false,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "apr": true,
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "dec": 30000
           }
         },
         {
@@ -5991,6 +5994,60 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran Desember 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran November 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran Oktober 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran September 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran Agustus 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran Juli 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran Juni 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran Mei 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C6 Qayah bayar iuran April 2026 (Rp 30.000)",
+      "date": "2026-12-24",
+      "ts": 1798120586047
+    },
     {
       "icon": "💰",
       "text": "Blok D D20 Rizky bayar iuran Desember 2026 (Rp 50.000)",
