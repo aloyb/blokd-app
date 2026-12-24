@@ -72,22 +72,35 @@ function computeBlockStats(block, trackingStartIdx = 0) {
       }
     });
     const lunas = dueMonths.every(m => member.payments && member.payments[m]);
-    if (lunas) lunasSampaiBulanIni += 1;
+    // ATURAN STATUS: rumah yang sudah bayar bulan berjalan (Desember) dianggap
+    // LUNAS, walaupun ada bulan sebelumnya yang kosong. Alasannya rumah bisa
+    // belum dihuni dari Januari (over kredit, dikontrakkan, baru ditempati),
+    // jadi tidak wajib bayar sejak awal tahun. Kas/saldo TIDAK terpengaruh:
+    // totalPaid tetap dihitung dari `payments` apa adanya.
+    const bayarBulanBerjalan = Boolean(member.payments && member.payments[thisMonth]);
+    const lunasAtauSudahBayarBulanIni = lunas || bayarBulanBerjalan;
+    if (lunasAtauSudahBayarBulanIni) lunasSampaiBulanIni += 1;
     // "Telat" = sudah pernah bayar di rentang yang dipantau, tapi belum lunas.
     // Sebelumnya ini dihitung dari `!payments[thisMonth]` sehingga rumah yang
     // belum bayar sama sekali ikut terhitung telat DAN nunggak (dobel), dan
     // angkanya tidak cocok dengan isi `telatList`.
-    if (!lunas && paidCount > 0) terlambat += 1;
+    if (!lunasAtauSudahBayarBulanIni && paidCount > 0) terlambat += 1;
     if (paidCount === 0) belumAdaBayar += 1;
     if (member.payments && member.payments[thisMonth]) bayarBulanIni += 1;
 
     const entry = { houseNumber: member.houseNumber, name: member.name };
-    if (lunas) {
+    if (lunasAtauSudahBayarBulanIni) {
       lunasList.push(entry);
     } else if (paidCount === 0) {
       nunggakList.push(entry);
     } else {
-      const bulanTelat = dueMonths.filter(m => !(member.payments && member.payments[m])).length;
+      // Bulan kosong SEBELUM pembayaran pertama tidak dihitung sebagai
+      // tunggakan (rumah belum dihuni / baru ditempati). Yang dihitung hanya
+      // bulan kosong sejak bulan pertama dia mulai bayar.
+      const firstPaidPos = dueMonths.findIndex(m => member.payments && member.payments[m]);
+      const bulanTelat = dueMonths.filter((m, pos) =>
+        (firstPaidPos === -1 || pos >= firstPaidPos) && !(member.payments && member.payments[m])
+      ).length;
       telatList.push({ ...entry, bulanTelat });
     }
   });
