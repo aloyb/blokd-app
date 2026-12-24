@@ -2846,7 +2846,7 @@
         },
         {
           "houseNumber": "D17",
-          "name": "Sain",
+          "name": "Nita",
           "amount": 50000,
           "isException": false,
           "payments": {
@@ -2861,7 +2861,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5994,6 +5994,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D17 Nita bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-24",
+      "ts": 1798154679955
+    },
     {
       "icon": "💰",
       "text": "Blok C C6 Qayah bayar iuran Desember 2026 (Rp 30.000)",
