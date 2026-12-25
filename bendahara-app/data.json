@@ -489,12 +489,12 @@
             "apr": true,
             "may": true,
             "jun": true,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5994,6 +5994,42 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A24 Zailani Amin bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798203827977
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A24 Zailani Amin bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798203827977
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A24 Zailani Amin bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798203827977
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A24 Zailani Amin bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798203827977
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A24 Zailani Amin bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798203827977
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A24 Zailani Amin bayar iuran Juli 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798203827977
+    },
     {
       "icon": "💰",
       "text": "Blok C C19 Sandi bayar iuran Desember 2026 (Rp 50.000)",
