@@ -1747,7 +1747,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -5994,6 +5994,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C19 Sandi bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-25",
+      "ts": 1798160369608
+    },
     {
       "icon": "💰",
       "text": "Blok D D17 Nita bayar iuran Desember 2026 (Rp 50.000)",
