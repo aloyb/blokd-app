@@ -10867,6 +10867,16 @@
       "date": "2026-12-01",
       "amount": 239000,
       "keterangan": "keperluan pos"
+    },
+    {
+      "date": "2026-12-26",
+      "amount": 685000,
+      "keterangan": "perbaikan lampu"
+    },
+    {
+      "date": "2026-12-26",
+      "amount": 150000,
+      "keterangan": "perbaikan portal"
     }
   ],
   "pemasukanKas": {
