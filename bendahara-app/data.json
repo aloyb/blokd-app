@@ -79,10 +79,10 @@
             "jun": true,
             "jul": true,
             "aug": true,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -168,7 +168,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -248,7 +248,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -2285,8 +2285,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -5994,6 +5994,54 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C45 Tamami bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C45 Tamami bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A4 Hasmi Elyas bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A4 Hasmi Elyas bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A4 Hasmi Elyas bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A4 Hasmi Elyas bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A12 Virgi bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A8 M Akbar Maula bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-27",
+      "ts": 1798343360912
+    },
     {
       "icon": "💰",
       "text": "Blok A A24 Zailani Amin bayar iuran Desember 2026 (Rp 50.000)",
