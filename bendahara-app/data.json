@@ -11009,6 +11009,26 @@
       "date": "2026-12-26",
       "amount": 150000,
       "keterangan": "perbaikan portal"
+    },
+    {
+      "date": "2026-12-28",
+      "amount": 3600000,
+      "keterangan": "wakar"
+    },
+    {
+      "date": "2026-12-28",
+      "amount": 250000,
+      "keterangan": "keperluan wakar"
+    },
+    {
+      "date": "2026-12-28",
+      "amount": 550000,
+      "keterangan": "uang lelah ketua dan bendahara"
+    },
+    {
+      "date": "2026-12-28",
+      "amount": 75000,
+      "keterangan": "fotocopy dan pembagian surat tunggakan iuran"
     }
   ],
   "pemasukanKas": {
