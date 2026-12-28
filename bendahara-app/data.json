@@ -4812,7 +4812,7 @@
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -4895,7 +4895,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -6006,6 +6006,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F21 Ari bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-28",
+      "ts": 1798468042152
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F17 Andre bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-28",
+      "ts": 1798468042152
+    },
     {
       "icon": "💰",
       "text": "Blok B B8 ARI bayar iuran Desember 2026 (Rp 20.000)",
