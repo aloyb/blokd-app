@@ -278,22 +278,36 @@
         },
         {
           "houseNumber": "A14",
-          "name": "-",
+          "name": "Rahmatullah",
           "amount": 50000,
           "isException": false,
           "payments": {
-            "jan": false,
-            "feb": false,
-            "mar": false,
-            "apr": false,
-            "may": false,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "jan": true,
+            "feb": true,
+            "mar": true,
+            "apr": true,
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "jan": 20000,
+            "feb": 20000,
+            "mar": 20000,
+            "apr": 20000,
+            "may": 20000,
+            "jun": 20000,
+            "jul": 20000,
+            "aug": 20000,
+            "sep": 20000,
+            "oct": 20000,
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
@@ -6006,6 +6020,78 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Oktober 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran September 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Agustus 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Juli 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Juni 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Mei 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran April 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Maret 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Februari 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A14 Rahmatullah bayar iuran Januari 2026 (Rp 20.000)",
+      "date": "2026-12-29",
+      "ts": 1798544405095
+    },
     {
       "icon": "💰",
       "text": "Blok C C33 Daeng bayar iuran November 2026 (Rp 50.000)",

@@ -127,7 +127,25 @@ function pad(n) { return String(n).padStart(2, '0'); }
 
 function parsePemasukan(str) {
   if (!str) return [];
-  const tokens = str
+  // Nama rumah ditulis user dalam tanda kurung: 'A14 12 20k (kasih nama Rahmatullah)'
+  // atau 'F10 kasih nama Lina'. Diambil dulu, lalu namanya dipasang ke rumah
+  // terakhir yang tersebut (atau rumah satu-satunya di laporan).
+  const nameHints = [];
+  let cleaned = String(str);
+  const parenRe = /\(([^)]*)\)/g;
+  let pm;
+  while ((pm = parenRe.exec(cleaned)) !== null) {
+    const inner = pm[1];
+    const mm = inner.match(/(?:kasih\s+nama|nama(?:nya)?)\s*[:=]?\s*([A-Za-z][A-Za-z .'\-]{1,40})/i);
+    if (mm) nameHints.push(mm[1].trim());
+    cleaned = cleaned.replace(pm[0], ' ');
+  }
+  const flatNm = cleaned.match(/(?:kasih\s+nama|nama(?:nya)?)\s*[:=]?\s*([A-Za-z][A-Za-z .'\-]{1,40})/i);
+  if (flatNm) {
+    nameHints.push(flatNm[1].trim());
+    cleaned = cleaned.replace(flatNm[0], ' ');
+  }
+  const tokens = cleaned
     .replace(/,/g, '')
     .split(/\s+/)
     .filter(Boolean)
@@ -161,6 +179,13 @@ function parsePemasukan(str) {
     // token lain diabaikan (nama rumah, dsb)
   }
   if (cur) out.push(cur);
+  // Pasang nama dari hint: kalau cuma satu rumah, nama itu miliknya.
+  // Kalau beberapa rumah, nama diberikan ke rumah terakhir yang disebut
+  // (pola yang dipakai user: 'A14 12 20k (kasih nama Rahmatullah)').
+  if (nameHints.length && out.length) {
+    const idx = out.length - 1;
+    out[idx].setName = nameHints[nameHints.length - 1];
+  }
   return out;
 }
 
@@ -245,7 +270,9 @@ function monthsToMark(member, spec) {
   const out = [];
   let i;
   if (lastIdx === -1) {
-    // belum pernah bayar -> mulai dari bulan berjalan
+    // Belum pernah bayar sama sekali. Kalau user minta 12 bulan, maksudnya
+    // setahun penuh Jan-Des (bukan sisa bulan dari bulan berjalan).
+    if (spec.months >= 12) return MONTHS.filter((k) => !member.payments[k]).slice(0, 12);
     i = new Date().getMonth();
   } else {
     i = lastIdx + 1;
@@ -304,7 +331,7 @@ function main() {
       perMonth[mk] = p.nominal || amountFor(member, mk);
       total += perMonth[mk];
     }
-    plan.payments.push({ house: p.house, name: member.name, months, perMonth, total, member });
+    plan.payments.push({ house: p.house, name: member.name, months, perMonth, total, member, setName: p.setName || null });
   }
 
   // --- pengeluaran ---
@@ -365,6 +392,16 @@ function main() {
   // ---- apply ----
   for (const p of plan.payments) {
     const target = findMember(data, p.house) || p.member;
+    // Revisi nama: hanya kalau user menyebut nama baru dan rumah belum punya nama
+    // (nama "-" / kosong). Nama yang sudah ada TIDAK ditimpa tanpa perintah eksplisit.
+    if (p.setName) {
+      const curName = String(target.name || '').trim();
+      if (!curName || curName === '-') {
+        target.name = p.setName;
+        p.nameChanged = p.name + ' -> ' + p.setName;
+        p.name = p.setName;
+      }
+    }
     for (const mk of p.months) {
       const eff = p.perMonth[mk];
       const base = amountFor(target, mk);
@@ -393,6 +430,7 @@ function main() {
   const lines = [];
   lines.push('LAPORAN DIPROSES:');
   for (const p of plan.payments) {
+    if (p.nameChanged) lines.push('  ~ Nama ' + p.house + ': ' + p.nameChanged);
     lines.push('  + Blok ' + p.house[0] + ' ' + p.house + ' ' + p.name + ': ' + p.months.map((m) => MONTH_LABEL[m] + ' Rp ' + p.perMonth[m].toLocaleString('id-ID')).join(', ') + ' = Rp ' + p.total.toLocaleString('id-ID'));
   }
   for (const e of plan.expenses) {
