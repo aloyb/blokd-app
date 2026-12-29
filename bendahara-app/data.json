@@ -2743,7 +2743,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -6020,6 +6020,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D10 Ajay bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-29",
+      "ts": 1798546303962
+    },
     {
       "icon": "💰",
       "text": "Blok A A14 Rahmatullah bayar iuran Desember 2026 (Rp 20.000)",
