@@ -2045,9 +2045,9 @@
             "jun": true,
             "jul": true,
             "aug": true,
-            "sep": false,
-            "oct": false,
-            "nov": false,
+            "sep": true,
+            "oct": true,
+            "nov": true,
             "dec": false
           }
         },
@@ -6006,6 +6006,24 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C33 Daeng bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-29",
+      "ts": 1798543074943
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C33 Daeng bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-29",
+      "ts": 1798543074943
+    },
+    {
+      "icon": "💰",
+      "text": "Blok C C33 Daeng bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-29",
+      "ts": 1798543074943
+    },
     {
       "icon": "💰",
       "text": "Blok C C24 - bayar iuran Desember 2026 (Rp 50.000)",
