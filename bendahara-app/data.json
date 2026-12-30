@@ -1403,7 +1403,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -6034,6 +6034,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C3 Uban bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798633167151
+    },
     {
       "icon": "💰",
       "text": "Blok E E20 IRFAN bayar iuran Desember 2026 (Rp 50.000)",
