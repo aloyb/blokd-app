@@ -1899,7 +1899,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -6034,6 +6034,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C25 Aulia R bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641921117
+    },
     {
       "icon": "💰",
       "text": "Blok D D31 Rian bayar iuran Desember 2026 (Rp 50.000)",
