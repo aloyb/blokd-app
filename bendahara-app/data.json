@@ -2832,18 +2832,32 @@
           "amount": 50000,
           "isException": false,
           "payments": {
-            "jan": false,
-            "feb": false,
-            "mar": false,
-            "apr": false,
-            "may": false,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "jan": true,
+            "feb": true,
+            "mar": true,
+            "apr": true,
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
+          },
+          "paidAmounts": {
+            "jan": 20000,
+            "feb": 20000,
+            "mar": 20000,
+            "apr": 20000,
+            "may": 20000,
+            "jun": 20000,
+            "jul": 20000,
+            "aug": 20000,
+            "sep": 20000,
+            "oct": 20000,
+            "nov": 20000,
+            "dec": 20000
           }
         },
         {
@@ -3980,17 +3994,17 @@
           "isException": false,
           "payments": {
             "jan": true,
-            "feb": false,
-            "mar": false,
-            "apr": false,
-            "may": false,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "feb": true,
+            "mar": true,
+            "apr": true,
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6020,6 +6034,144 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Juli 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Juni 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Mei 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran April 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Maret 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok E E20 IRFAN bayar iuran Februari 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Desember 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran November 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Oktober 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran September 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Agustus 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Juli 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Juni 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Mei 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran April 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Maret 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Februari 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D15 Misran bayar iuran Januari 2026 (Rp 20.000)",
+      "date": "2026-12-30",
+      "ts": 1798631456758
+    },
     {
       "icon": "💰",
       "text": "Blok D D10 Ajay bayar iuran Desember 2026 (Rp 50.000)",
