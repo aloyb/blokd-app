@@ -4576,8 +4576,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6034,6 +6034,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F4 Faisal bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798634338875
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F4 Faisal bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798634338875
+    },
     {
       "icon": "💰",
       "text": "Blok C C3 Uban bayar iuran Desember 2026 (Rp 50.000)",
