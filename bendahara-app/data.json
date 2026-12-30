@@ -3186,14 +3186,14 @@
             "feb": true,
             "mar": true,
             "apr": true,
-            "may": false,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "may": true,
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6034,6 +6034,54 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran Juli 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran Juni 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D31 Rian bayar iuran Mei 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798641320485
+    },
     {
       "icon": "💰",
       "text": "Blok F F4 Faisal bayar iuran Desember 2026 (Rp 50.000)",
