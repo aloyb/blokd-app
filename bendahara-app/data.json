@@ -3132,8 +3132,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6034,6 +6034,18 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok D D28 Syarif bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798645271913
+    },
+    {
+      "icon": "💰",
+      "text": "Blok D D28 Syarif bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798645271913
+    },
     {
       "icon": "💰",
       "text": "Blok C C12 Saleh bayar iuran Desember 2026 (Rp 50.000)",
