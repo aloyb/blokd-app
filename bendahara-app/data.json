@@ -361,13 +361,13 @@
             "mar": true,
             "apr": true,
             "may": true,
-            "jun": false,
-            "jul": false,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "jun": true,
+            "jul": true,
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -527,8 +527,8 @@
             "aug": true,
             "sep": true,
             "oct": true,
-            "nov": false,
-            "dec": false
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6034,6 +6034,60 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran Juli 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A17 Aspar bayar iuran Juni 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A25 Syaiful Rasyid bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
+    {
+      "icon": "💰",
+      "text": "Blok A A25 Syaiful Rasyid bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-30",
+      "ts": 1798642771313
+    },
     {
       "icon": "💰",
       "text": "Blok C C25 Aulia R bayar iuran Desember 2026 (Rp 50.000)",
