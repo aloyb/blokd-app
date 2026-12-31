@@ -11575,6 +11575,11 @@
       "date": "2026-12-28",
       "amount": 75000,
       "keterangan": "fotocopy dan pembagian surat tunggakan iuran"
+    },
+    {
+      "date": "2026-12-31",
+      "amount": 1200000,
+      "keterangan": "sampah"
     }
   ],
   "pemasukanKas": {
