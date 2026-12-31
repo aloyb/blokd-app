@@ -5037,7 +5037,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           },
           "paidAmounts": {
             "jan": 30000,
@@ -5050,7 +5050,8 @@
             "aug": 30000,
             "sep": 30000,
             "oct": 30000,
-            "nov": 30000
+            "nov": 30000,
+            "dec": 30000
           }
         },
         {
@@ -6048,6 +6049,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F26 Alpi bayar iuran Desember 2026 (Rp 30.000)",
+      "date": "2026-12-31",
+      "ts": 1798731876849
+    },
     {
       "icon": "💰",
       "text": "Blok F F16 Rudi bayar iuran Desember 2026 (Rp 50.000)",
