@@ -4830,11 +4830,11 @@
             "may": true,
             "jun": true,
             "jul": true,
-            "aug": false,
-            "sep": false,
-            "oct": false,
-            "nov": false,
-            "dec": false
+            "aug": true,
+            "sep": true,
+            "oct": true,
+            "nov": true,
+            "dec": true
           }
         },
         {
@@ -6048,6 +6048,36 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok F F16 Rudi bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2026-12-31",
+      "ts": 1798731162878
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F16 Rudi bayar iuran November 2026 (Rp 50.000)",
+      "date": "2026-12-31",
+      "ts": 1798731162878
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F16 Rudi bayar iuran Oktober 2026 (Rp 50.000)",
+      "date": "2026-12-31",
+      "ts": 1798731162878
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F16 Rudi bayar iuran September 2026 (Rp 50.000)",
+      "date": "2026-12-31",
+      "ts": 1798731162878
+    },
+    {
+      "icon": "💰",
+      "text": "Blok F F16 Rudi bayar iuran Agustus 2026 (Rp 50.000)",
+      "date": "2026-12-31",
+      "ts": 1798731162878
+    },
     {
       "icon": "💰",
       "text": "Blok D D11 Ahmad bayar iuran Desember 2026 (Rp 50.000)",
