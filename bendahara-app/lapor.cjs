@@ -125,6 +125,27 @@ function isAmountTok(tok) {
 
 function pad(n) { return String(n).padStart(2, '0'); }
 
+// Ubah rentang bulan jadi daftar bulan. Contoh:
+//   "6 juli-desember" -> "juli agustus september oktober november desember"
+//   "jul-des"         -> "jul aug sep oct nov dec"
+//   "jan-mar"         -> "jan feb mar"
+function expandMonthRange(str) {
+  return String(str).replace(/\b([a-z]+)\s*(?:-|\u2013|s\/d|sd|sampai|hingga)\s*([a-z]+)\b/gi, (all, a, b) => {
+    const ia = MONTHS.indexOf(MONTH_ALIAS[String(a).toLowerCase()]);
+    const ib = MONTHS.indexOf(MONTH_ALIAS[String(b).toLowerCase()]);
+    if (ia === -1 || ib === -1 || ia === ib) return all;
+    const out = [];
+    let i = ia;
+    for (;;) {
+      out.push(MONTHS[i]);
+      if (i === ib) break;
+      i = (i + 1) % 12;
+      if (out.length > 12) return all; // penjaga loop
+    }
+    return out.join(' ');
+  });
+}
+
 function parsePemasukan(str) {
   if (!str) return [];
   // Nama rumah ditulis user dalam tanda kurung: 'A14 12 20k (kasih nama Rahmatullah)'
@@ -140,6 +161,9 @@ function parsePemasukan(str) {
     if (mm) nameHints.push(mm[1].trim());
     cleaned = cleaned.replace(pm[0], ' ');
   }
+  // Rentang bulan (mis. "D14 6 juli-desember" / "C24 jan-mar"): diubah dulu jadi
+  // daftar bulan eksplisit supaya tidak dianggap "N bulan mulai sekarang".
+  cleaned = expandMonthRange(cleaned);
   const flatNm = cleaned.match(/(?:kasih\s+nama|nama(?:nya)?)\s*[:=]?\s*([A-Za-z][A-Za-z .'\-]{1,40})/i);
   if (flatNm) {
     nameHints.push(flatNm[1].trim());
@@ -161,13 +185,15 @@ function parsePemasukan(str) {
       cur = { house: t.toUpperCase(), months: 1, month: null, nominal: null };
       continue;
     }
-    // nama bulan: "juni"
-    if (MONTH_ALIAS[low] && cur && cur.month == null && cur.months === 1) {
-      cur.month = MONTH_ALIAS[low];
+    // nama bulan: "juni" — dan beberapa bulan sekaligus ("juli agustus ...")
+    if (MONTH_ALIAS[low] && cur) {
+      if (!cur.list) cur.list = cur.month ? [cur.month] : [];
+      cur.list.push(MONTH_ALIAS[low]);
+      cur.month = null; // mode daftar bulan eksplisit
       continue;
     }
     // angka murni = jumlah bulan (hanya kalau angka kecil 1-24, bukan nominal besar)
-    if (/^\d{1,2}$/.test(t) && cur && cur.months === 1 && cur.month == null) {
+    if (/^\d{1,2}$/.test(t) && cur && cur.months === 1 && cur.month == null && !cur.list) {
       cur.months = parseInt(t, 10);
       continue;
     }
@@ -264,7 +290,8 @@ function findMember(data, house) {
 }
 
 function monthsToMark(member, spec) {
-  // spec: {months, month} -> daftar key bulan yang akan ditandai
+  // spec: {months, month, list} -> daftar key bulan yang akan ditandai
+  if (spec.list && spec.list.length) return spec.list.slice();
   if (spec.month) return [spec.month];
   const lastIdx = MONTHS.reduce((acc, k, i) => (member.payments[k] ? i : acc), -1);
   const out = [];
