@@ -6024,7 +6024,7 @@
             "mar": true,
             "apr": true,
             "may": true,
-            "jun": false,
+            "jun": true,
             "jul": false,
             "aug": false,
             "sep": false,
@@ -6078,6 +6078,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok G G41 Izharuddin bayar iuran Juni 2026 (Rp 50.000)",
+      "date": "2027-01-02",
+      "ts": 1798890569082
+    },
     {
       "icon": "💰",
       "text": "Blok C C23 Nazar bayar iuran Desember 2026 (Rp 50.000)",
