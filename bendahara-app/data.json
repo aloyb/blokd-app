@@ -6024,13 +6024,13 @@
             "mar": true,
             "apr": true,
             "may": true,
-            "jun": true,
+            "jun": false,
             "jul": false,
             "aug": false,
             "sep": false,
             "oct": false,
             "nov": false,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -6080,7 +6080,7 @@
   "activityLog": [
     {
       "icon": "💰",
-      "text": "Blok G G41 Izharuddin bayar iuran Juni 2026 (Rp 50.000)",
+      "text": "Blok G G41 Izharuddin bayar iuran Desember 2026 (Rp 50.000)",
       "date": "2027-01-02",
       "ts": 1798890569082
     },
