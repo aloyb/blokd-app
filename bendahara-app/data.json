@@ -1881,7 +1881,7 @@
             "sep": true,
             "oct": true,
             "nov": true,
-            "dec": false
+            "dec": true
           }
         },
         {
@@ -6078,6 +6078,12 @@
     }
   },
   "activityLog": [
+    {
+      "icon": "💰",
+      "text": "Blok C C23 Nazar bayar iuran Desember 2026 (Rp 50.000)",
+      "date": "2027-01-02",
+      "ts": 1798878352617
+    },
     {
       "icon": "💰",
       "text": "Blok C C40 Ikhwan bayar iuran Desember 2026 (Rp 20.000)",
